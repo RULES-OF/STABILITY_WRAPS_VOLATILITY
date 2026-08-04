@@ -58,6 +58,7 @@ The top-level directory is the thing that survives all patch increments. Visitor
 | `SINGULARS_WORK_IN_SINGULAR_SPACE` | Subagent sovereignty requires knowing which `_/` is stable |
 | `SUPERNALS_LIVE_IN_TRIPLE_UNDERSCORE` | Depth prefix rules are a parallel axis, not a contradiction |
 | `ASCENT_AND_DESCENT_ARE_ENCODED_IN_PATH_ORDER` | Direction encoding reads the depth sequence, not the name sequence |
+| `github-issue-lifecycle/ENDURING_SUBSTRATES_CANNOT_BE_WRAPPED_BY_VOLATILE_ONES` *(cross-domain)* | Converse-application, not a dependency: same axiom (what endures wraps what changes), read in the infrastructure-durability domain instead of the naming/path domain this rule was formalized in |
 
 ---
 
